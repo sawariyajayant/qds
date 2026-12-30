@@ -1,6 +1,6 @@
 # QBIT — Quantum Digital Signature Threat Detection Framework
 
-**Built for Hacktivate 2.0**
+**Built for SIH 2026**
 
 A live, working simulation of a teleportation-based Quantum Digital Signature (QDS) protocol, paired with a real-time statistical engine that detects forgery, impersonation, replay, and quantum channel manipulation attacks — using pure math and statistics, with no AI or machine learning involved.
 
